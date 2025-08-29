@@ -1,0 +1,20 @@
+superman@test.com
+superman
+super;123
+
+---------------------------------------------------------------------------------------------------
+johny
+blabla;123
+---------------------------------------------------------------------------------------------------
+
+Users can add Expenses in a group. An expense has:
+
+
+Paid by (user)
+Amount (in integer cents or smallest currency unit)
+Participants (subset of group members)
+
+Split type:
+Equal split (default)
+Exact split (user specifies amounts per participant)
+Percent split (user specifies % per participant)
